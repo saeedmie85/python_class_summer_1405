@@ -24,4 +24,4 @@ public class Gun extends Weapon {
 	public void shoot(){
 
 	}
-}//end Gun
+}//end Gun//end Gun
