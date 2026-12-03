@@ -1,0 +1,8 @@
+Date, greet, (), {} resut = hello
+Date, sum_, (5, 8), {} resut = 13
+Date, multiply, (9, 10, 6), {} resut = 540
+Date, sum_, (5, 8), {} resut = 13
+Date, multiply, (9, 10), {'c': 6} resut = 540
+14:45:06, greet, (), {} resut = hello
+14:45:10, sum_, (5, 8), {} resut = 13
+14:45:10, multiply, (9, 10), {'c': 6} resut = 540
